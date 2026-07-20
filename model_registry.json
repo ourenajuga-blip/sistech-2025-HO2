@@ -1,0 +1,390 @@
+[
+  {
+    "version": "v0",
+    "created_at": "2026-07-20T14:53:28.853725+00:00",
+    "model_type": "RandomForestRegressor",
+    "hyperparams": {
+      "n_estimators": 40,
+      "max_depth": 10,
+      "min_samples_leaf": 12
+    },
+    "trained_on_months": [
+      "2024-01",
+      "2024-02",
+      "2024-03",
+      "2024-04",
+      "2024-05",
+      "2024-06",
+      "2024-07",
+      "2024-08",
+      "2024-09",
+      "2024-10",
+      "2024-11",
+      "2024-12"
+    ],
+    "n_rows_train": 214712,
+    "trigger_reason": "initial_training",
+    "drift_metric_D": null,
+    "decision": "promoted (initial champion)"
+  },
+  {
+    "version": null,
+    "created_at": "2026-07-20T14:53:28.935071+00:00",
+    "batch_month": "2025-01",
+    "drift_metric_D": 0.3124,
+    "drift_triggered": true,
+    "champion_version_before": "v0",
+    "champion_eval_on_batch": {
+      "MAE": 4.577,
+      "RMSE": 5.669,
+      "R2": 0.303
+    },
+    "model_type": "RandomForestRegressor",
+    "challenger_version": "v1",
+    "challenger_trained_on_months": "2024-01..2024-12 (12 bulan, 214,712 baris)",
+    "challenger_eval_on_batch": {
+      "MAE": 4.577,
+      "RMSE": 5.669,
+      "R2": 0.303
+    },
+    "mae_improvement_pct": 0.0,
+    "fit_time_sec": 12.6,
+    "decision": "REJECTED (challenger v1 tidak capai margin 5%), champion tetap v0"
+  },
+  {
+    "version": null,
+    "created_at": "2026-07-20T14:53:41.707003+00:00",
+    "batch_month": "2025-02",
+    "drift_metric_D": 0.3573,
+    "drift_triggered": true,
+    "champion_version_before": "v0",
+    "champion_eval_on_batch": {
+      "MAE": 4.704,
+      "RMSE": 5.847,
+      "R2": 0.252
+    },
+    "model_type": "RandomForestRegressor",
+    "challenger_version": "v2",
+    "challenger_trained_on_months": "2024-01..2025-01 (13 bulan, 230,350 baris)",
+    "challenger_eval_on_batch": {
+      "MAE": 4.641,
+      "RMSE": 5.711,
+      "R2": 0.286
+    },
+    "mae_improvement_pct": 1.33,
+    "fit_time_sec": 13.7,
+    "decision": "REJECTED (challenger v2 tidak capai margin 5%), champion tetap v0"
+  },
+  {
+    "version": null,
+    "created_at": "2026-07-20T14:53:55.797085+00:00",
+    "batch_month": "2025-03",
+    "drift_metric_D": 0.4035,
+    "drift_triggered": true,
+    "champion_version_before": "v0",
+    "champion_eval_on_batch": {
+      "MAE": 4.979,
+      "RMSE": 6.284,
+      "R2": 0.164
+    },
+    "model_type": "RandomForestRegressor",
+    "challenger_version": "v3",
+    "challenger_trained_on_months": "2024-01..2025-02 (14 bulan, 244,551 baris)",
+    "challenger_eval_on_batch": {
+      "MAE": 4.687,
+      "RMSE": 5.808,
+      "R2": 0.286
+    },
+    "mae_improvement_pct": 5.86,
+    "fit_time_sec": 14.2,
+    "decision": "PROMOTED -> v3"
+  },
+  {
+    "version": null,
+    "created_at": "2026-07-20T14:54:10.204679+00:00",
+    "batch_month": "2025-04",
+    "drift_metric_D": 0.4179,
+    "drift_triggered": true,
+    "champion_version_before": "v3",
+    "champion_eval_on_batch": {
+      "MAE": 4.986,
+      "RMSE": 6.224,
+      "R2": 0.18
+    },
+    "model_type": "RandomForestRegressor",
+    "challenger_version": "v4",
+    "challenger_trained_on_months": "2024-01..2025-03 (15 bulan, 260,663 baris)",
+    "challenger_eval_on_batch": {
+      "MAE": 4.707,
+      "RMSE": 5.769,
+      "R2": 0.295
+    },
+    "mae_improvement_pct": 5.59,
+    "fit_time_sec": 15.1,
+    "decision": "PROMOTED -> v4"
+  },
+  {
+    "version": null,
+    "created_at": "2026-07-20T14:54:25.536532+00:00",
+    "batch_month": "2025-05",
+    "drift_metric_D": 0.444,
+    "drift_triggered": true,
+    "champion_version_before": "v4",
+    "champion_eval_on_batch": {
+      "MAE": 4.9,
+      "RMSE": 6.095,
+      "R2": 0.211
+    },
+    "model_type": "RandomForestRegressor",
+    "challenger_version": "v5",
+    "challenger_trained_on_months": "2024-01..2025-04 (16 bulan, 276,729 baris)",
+    "challenger_eval_on_batch": {
+      "MAE": 4.683,
+      "RMSE": 5.767,
+      "R2": 0.294
+    },
+    "mae_improvement_pct": 4.41,
+    "fit_time_sec": 16.4,
+    "decision": "REJECTED (challenger v5 tidak capai margin 5%), champion tetap v4"
+  },
+  {
+    "version": null,
+    "created_at": "2026-07-20T14:54:42.161841+00:00",
+    "batch_month": "2025-06",
+    "drift_metric_D": 0.4915,
+    "drift_triggered": true,
+    "champion_version_before": "v4",
+    "champion_eval_on_batch": {
+      "MAE": 5.343,
+      "RMSE": 6.714,
+      "R2": 0.074
+    },
+    "model_type": "RandomForestRegressor",
+    "challenger_version": "v6",
+    "challenger_trained_on_months": "2024-01..2025-05 (17 bulan, 293,875 baris)",
+    "challenger_eval_on_batch": {
+      "MAE": 4.717,
+      "RMSE": 5.818,
+      "R2": 0.305
+    },
+    "mae_improvement_pct": 11.71,
+    "fit_time_sec": 17.5,
+    "decision": "PROMOTED -> v6"
+  },
+  {
+    "version": null,
+    "created_at": "2026-07-20T14:54:59.963862+00:00",
+    "batch_month": "2025-07",
+    "drift_metric_D": 0.4926,
+    "drift_triggered": true,
+    "champion_version_before": "v6",
+    "champion_eval_on_batch": {
+      "MAE": 4.792,
+      "RMSE": 5.988,
+      "R2": 0.251
+    },
+    "model_type": "RandomForestRegressor",
+    "challenger_version": "v7",
+    "challenger_trained_on_months": "2024-01..2025-06 (18 bulan, 311,467 baris)",
+    "challenger_eval_on_batch": {
+      "MAE": 4.603,
+      "RMSE": 5.686,
+      "R2": 0.325
+    },
+    "mae_improvement_pct": 3.95,
+    "fit_time_sec": 19.1,
+    "decision": "REJECTED (challenger v7 tidak capai margin 5%), champion tetap v6"
+  },
+  {
+    "version": null,
+    "created_at": "2026-07-20T14:55:19.430227+00:00",
+    "batch_month": "2025-08",
+    "drift_metric_D": 0.5376,
+    "drift_triggered": true,
+    "champion_version_before": "v6",
+    "champion_eval_on_batch": {
+      "MAE": 5.165,
+      "RMSE": 6.494,
+      "R2": 0.128
+    },
+    "model_type": "RandomForestRegressor",
+    "challenger_version": "v8",
+    "challenger_trained_on_months": "2024-01..2025-07 (19 bulan, 330,249 baris)",
+    "challenger_eval_on_batch": {
+      "MAE": 4.68,
+      "RMSE": 5.798,
+      "R2": 0.305
+    },
+    "mae_improvement_pct": 9.4,
+    "fit_time_sec": 19.9,
+    "decision": "PROMOTED -> v8"
+  },
+  {
+    "version": null,
+    "created_at": "2026-07-20T14:55:46.725074+00:00",
+    "batch_month": "2025-09",
+    "drift_metric_D": 0.5325,
+    "drift_triggered": true,
+    "champion_version_before": "v8",
+    "champion_eval_on_batch": {
+      "MAE": 4.879,
+      "RMSE": 6.062,
+      "R2": 0.224
+    },
+    "model_type": "RandomForestRegressor",
+    "challenger_version": "v9",
+    "challenger_trained_on_months": "2024-01..2025-08 (20 bulan, 348,085 baris)",
+    "challenger_eval_on_batch": {
+      "MAE": 4.674,
+      "RMSE": 5.748,
+      "R2": 0.303
+    },
+    "mae_improvement_pct": 4.21,
+    "fit_time_sec": 20.8,
+    "decision": "REJECTED (challenger v9 tidak capai margin 5%), champion tetap v8"
+  },
+  {
+    "version": null,
+    "created_at": "2026-07-20T14:56:07.774051+00:00",
+    "batch_month": "2025-10",
+    "drift_metric_D": 0.5744,
+    "drift_triggered": true,
+    "champion_version_before": "v8",
+    "champion_eval_on_batch": {
+      "MAE": 5.11,
+      "RMSE": 6.422,
+      "R2": 0.132
+    },
+    "model_type": "RandomForestRegressor",
+    "challenger_version": "v10",
+    "challenger_trained_on_months": "2024-01..2025-09 (21 bulan, 365,190 baris)",
+    "challenger_eval_on_batch": {
+      "MAE": 4.613,
+      "RMSE": 5.684,
+      "R2": 0.32
+    },
+    "mae_improvement_pct": 9.73,
+    "fit_time_sec": 21.7,
+    "decision": "PROMOTED -> v10"
+  },
+  {
+    "version": null,
+    "created_at": "2026-07-20T14:56:29.712672+00:00",
+    "batch_month": "2025-11",
+    "drift_metric_D": 0.5703,
+    "drift_triggered": true,
+    "champion_version_before": "v10",
+    "champion_eval_on_batch": {
+      "MAE": 4.885,
+      "RMSE": 6.075,
+      "R2": 0.245
+    },
+    "model_type": "RandomForestRegressor",
+    "challenger_version": "v11",
+    "challenger_trained_on_months": "2024-01..2025-10 (22 bulan, 382,584 baris)",
+    "challenger_eval_on_batch": {
+      "MAE": 4.759,
+      "RMSE": 5.863,
+      "R2": 0.297
+    },
+    "mae_improvement_pct": 2.58,
+    "fit_time_sec": 22.9,
+    "decision": "REJECTED (challenger v11 tidak capai margin 5%), champion tetap v10"
+  },
+  {
+    "version": null,
+    "created_at": "2026-07-20T14:56:52.842045+00:00",
+    "batch_month": "2025-12",
+    "drift_metric_D": 0.6086,
+    "drift_triggered": true,
+    "champion_version_before": "v10",
+    "champion_eval_on_batch": {
+      "MAE": 5.008,
+      "RMSE": 6.311,
+      "R2": 0.169
+    },
+    "model_type": "RandomForestRegressor",
+    "challenger_version": "v12",
+    "challenger_trained_on_months": "2024-01..2025-11 (23 bulan, 398,096 baris)",
+    "challenger_eval_on_batch": {
+      "MAE": 4.662,
+      "RMSE": 5.748,
+      "R2": 0.311
+    },
+    "mae_improvement_pct": 6.92,
+    "fit_time_sec": 23.7,
+    "decision": "PROMOTED -> v12"
+  },
+  {
+    "version": null,
+    "created_at": "2026-07-20T14:57:16.819626+00:00",
+    "batch_month": "2026-01",
+    "drift_metric_D": 0.6037,
+    "drift_triggered": true,
+    "champion_version_before": "v12",
+    "champion_eval_on_batch": {
+      "MAE": 4.903,
+      "RMSE": 6.103,
+      "R2": 0.226
+    },
+    "model_type": "RandomForestRegressor",
+    "challenger_version": "v13",
+    "challenger_trained_on_months": "2024-01..2025-12 (24 bulan, 412,934 baris)",
+    "challenger_eval_on_batch": {
+      "MAE": 4.786,
+      "RMSE": 5.897,
+      "R2": 0.278
+    },
+    "mae_improvement_pct": 2.39,
+    "fit_time_sec": 24.6,
+    "decision": "REJECTED (challenger v13 tidak capai margin 5%), champion tetap v12"
+  },
+  {
+    "version": null,
+    "created_at": "2026-07-20T14:57:41.699714+00:00",
+    "batch_month": "2026-02",
+    "drift_metric_D": 0.6434,
+    "drift_triggered": true,
+    "champion_version_before": "v12",
+    "champion_eval_on_batch": {
+      "MAE": 5.156,
+      "RMSE": 6.472,
+      "R2": 0.124
+    },
+    "model_type": "RandomForestRegressor",
+    "challenger_version": "v14",
+    "challenger_trained_on_months": "2024-01..2026-01 (25 bulan, 427,298 baris)",
+    "challenger_eval_on_batch": {
+      "MAE": 4.713,
+      "RMSE": 5.808,
+      "R2": 0.294
+    },
+    "mae_improvement_pct": 8.6,
+    "fit_time_sec": 25.7,
+    "decision": "PROMOTED -> v14"
+  },
+  {
+    "version": null,
+    "created_at": "2026-07-20T14:58:07.759922+00:00",
+    "batch_month": "2026-03",
+    "drift_metric_D": 0.6405,
+    "drift_triggered": true,
+    "champion_version_before": "v14",
+    "champion_eval_on_batch": {
+      "MAE": 5.019,
+      "RMSE": 6.252,
+      "R2": 0.215
+    },
+    "model_type": "RandomForestRegressor",
+    "challenger_version": "v15",
+    "challenger_trained_on_months": "2024-01..2026-02 (26 bulan, 441,268 baris)",
+    "challenger_eval_on_batch": {
+      "MAE": 4.798,
+      "RMSE": 5.924,
+      "R2": 0.295
+    },
+    "mae_improvement_pct": 4.41,
+    "fit_time_sec": 26.4,
+    "decision": "REJECTED (challenger v15 tidak capai margin 5%), champion tetap v14"
+  }
+]
